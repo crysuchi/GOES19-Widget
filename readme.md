@@ -2,6 +2,9 @@
 
 Widget de escritorio interactivo y ligero para Windows (compatible con Linux) que muestra imágenes satelitales **Full Disk** en tiempo real del satélite **GOES-19 (GOES-East)** reproyectadas a Mercator sobre un mapa interactivo, junto con **clima local en tiempo real** y **alertas meteorológicas oficiales** (SMN Argentina y NWS EE. UU.).
 
+![](https://i.imgur.com/u03vdTc.gif)
+
+![build: in progress](https://img.shields.io/badge/build-in_progress-2ea043)
 ---
 
 ##  Características y Funciones Principales
@@ -18,11 +21,13 @@ Widget de escritorio interactivo y ligero para Windows (compatible con Linux) qu
   * **Rápida:** Descarga `1808 px` y reproyecta a `960 px` de ancho.
 * **Caché local inteligente:** Servidor HTTP local en `127.0.0.1` con soporte `ETag` / `If-Modified-Since` para evitar descargas innecesarias y conservar los últimos cuadros disponibles en disco (`cache_v3/`).
 * **Calibración y ajuste fino:** Controles de desplazamiento en Latitud y Longitud (`±0.02°` y `±0.1°`) con valor calibrado preestablecido (`+0.26°` en longitud) y botón de reinicio a `0.00°`.
+![](https://i.imgur.com/yb2gdjz.jpeg)
 
 ###  Reproductor
 * **Control rápido de opacidad:** Deslizador en la barra inferior para ajustar la transparencia de la capa satelital.
 * **Cantidad de cuadros y actualización configurables:** Preajustes de `6`, `12`, `24` o `36` imágenes (o valor personalizado de `2` a `48`) y refresco automático cada `10`, `15`, `30` o `60` minutos (o personalizado de `5` a `240` min).
 * **Caché LRU de cuadros procesados en Canvas:** El recorte de fondo transparente se calcula una sola vez por cuadro (y se precarga en segundo plano).
+ ![](https://i.imgur.com/KqawzR3.gif)
 
 ### Composición Visual
 * **5 mapas base seleccionables:**
@@ -34,7 +39,9 @@ Widget de escritorio interactivo y ligero para Windows (compatible con Linux) qu
 * **Modo de mezcla y recorte de fondo:**
   * **Mezcla:** `Normal` o `Pantalla`.
   * **Quitar fondo automático:** Elimina el fondo oscuro/gris del satélite para mostrar únicamente la nubosidad, con controles en tiempo real de **Corte** (`20–220`) y **Suavizado** (`10–90`).
-* **Opacidad.
+* **Opacidad**.
+  
+![](https://i.imgur.com/p5wKdoW.jpeg)
 
 ### Alertas Meteorológicas
 * **Ubicación automática o personalizada:** Detecta la ubicación local por IP al iniciar y permite buscar cualquier ciudad del mundo desde **Clima**.
@@ -42,12 +49,16 @@ Widget de escritorio interactivo y ligero para Windows (compatible con Linux) qu
   * **Argentina:** Feed CAP oficial del Servicio Meteorológico Nacional (**SMN**), con descarga en paralelo de archivos XML CAP y verificación por polígono geográfico, radio circular y nombre de área.
   * API oficial de alertas activas del National Weather Service (**NWS / NOAA**).
 
+![](https://i.imgur.com/jYKb1CE.jpeg)
+
 ### Interfaz
 * **Interfaz adaptable**.
 * **Personalización total de colores:** Podés elegir el **Color de acento** y el **Color de paneles** usando el selector de color nativo del sistema o ingresando el código hexadecimal (`#RRGGBB`), con 6 paletas predefinidas y ajuste automático de contraste de texto.
 * **Ventana sin bordes con esquinas redondeadas:** Utiliza DWM nativo en Windows 11.
 * **Fijado al escritorio / Flotante:** Alterna entre mantener el widget siempre abajo (fijado al fondo del escritorio) o siempre visible encima de las demás ventanas.
 * **Inicio con el sistema:** Opción desactivada por defecto en **Ajustes** (en Windows usa el registro de usuario `HKCU\...\Run` con `pythonw.exe`; en Linux genera una entrada `.desktop` en `~/.config/autostart/`).
+
+
 
 ---
 
