@@ -43,7 +43,7 @@ Widget de escritorio interactivo y ligero para Windows (compatible con Linux) qu
   * API oficial de alertas activas del National Weather Service (**NWS / NOAA**).
 
 ### Interfaz
-* **Interfaz adaptable.
+* **Interfaz adaptable**.
 * **Personalización total de colores:** Podés elegir el **Color de acento** y el **Color de paneles** usando el selector de color nativo del sistema o ingresando el código hexadecimal (`#RRGGBB`), con 6 paletas predefinidas y ajuste automático de contraste de texto.
 * **Ventana sin bordes con esquinas redondeadas:** Utiliza DWM nativo en Windows 11.
 * **Fijado al escritorio / Flotante:** Alterna entre mantener el widget siempre abajo (fijado al fondo del escritorio) o siempre visible encima de las demás ventanas.
