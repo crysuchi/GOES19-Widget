@@ -1,0 +1,9 @@
+venv/
+venv_build/
+__pycache__/
+cache_v3/
+build/
+dist/
+config.json
+*.py[cod]
+*.log
